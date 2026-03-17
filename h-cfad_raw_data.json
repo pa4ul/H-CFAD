@@ -1,0 +1,736 @@
+[
+  {
+    "visited_page": "https://zalando.at",
+    "script_url": "https://www.zalando.at/akam/13/5ce4cfff",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "Soft Ruddy Foothold 2",
+      "!H71JCaj)]# 1@#"
+    ],
+    "timestamp": "2026-03-12T14:29:47.523Z"
+  },
+  {
+    "visited_page": "https://zalando.at",
+    "script_url": "https://www.zalando.at/beOUiK/Vsr/UP4/4csVeRqm/QXEfwmEb/dShZdgwB/Nxx2XB/JZeUUB?v=7110478e-c2ee-ed4f-22e9-0825b3d017d4",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "SomeCanvasFingerPrint.65@345876",
+      "SomeCanvasFingerPrint.65@345876"
+    ],
+    "timestamp": "2026-03-12T14:29:48.257Z"
+  },
+  {
+    "visited_page": "https://blsp.at",
+    "script_url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/ov2/av0/rch/qmphb/0x4AAAAAAAAjq6WYeRDKmebM/dark/fbE/new/normal?lang=auto",
+    "method": "getImageData",
+    "confidence": "AMBIGUOUS",
+    "score": 3,
+    "reason": "Extraction (getImageData) | Small area (1x1) | Text rendered",
+    "texts": [
+      "\\uD83C\\uDDFA\\uD83C\\uDDF8"
+    ],
+    "timestamp": "2026-03-12T14:30:00.674Z"
+  },
+  {
+    "visited_page": "https://blsp.at",
+    "script_url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/ov2/av0/rch/qmphb/0x4AAAAAAAAjq6WYeRDKmebM/dark/fbE/new/normal?lang=auto",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "Ry",
+      "@H1"
+    ],
+    "timestamp": "2026-03-12T14:30:00.744Z"
+  },
+  {
+    "visited_page": "https://blsp.at",
+    "script_url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/ov2/av0/rch/qmphb/0x4AAAAAAAAjq6WYeRDKmebM/dark/fbE/new/normal?lang=auto",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "Ry",
+      "@H1"
+    ],
+    "timestamp": "2026-03-12T14:30:00.764Z"
+  },
+  {
+    "visited_page": "https://hosttech.at",
+    "script_url": "https://js-eu1.hs-analytics.net/analytics/1773126600000/25326507.js",
+    "method": "toDataURL",
+    "confidence": "CONFIRMED",
+    "score": 13,
+    "reason": "Extraction (toDataURL) | Text rendered | Suspicious text detected",
+    "texts": [
+      "Cwm fjordbank gly 😃",
+      "Cwm fjordbank gly 😃"
+    ],
+    "timestamp": "2026-03-12T14:30:26.619Z"
+  },
+  {
+    "visited_page": "https://hosttech.at",
+    "script_url": "https://js-eu1.hs-analytics.net/analytics/1773126600000/25326507.js",
+    "method": "toDataURL",
+    "confidence": "CONFIRMED",
+    "score": 13,
+    "reason": "Extraction (toDataURL) | Text rendered | Suspicious text detected",
+    "texts": [
+      "Cwm fjordbank gly 😃",
+      "Cwm fjordbank gly 😃"
+    ],
+    "timestamp": "2026-03-12T14:30:26.619Z"
+  },
+  {
+    "visited_page": "https://hosttech.at",
+    "script_url": "https://js-eu1.hs-analytics.net/analytics/1773126600000/25326507.js",
+    "method": "toDataURL",
+    "confidence": "CONFIRMED",
+    "score": 13,
+    "reason": "Extraction (toDataURL) | Text rendered | Suspicious text detected",
+    "texts": [
+      "Cwm fjordbank gly 😃",
+      "Cwm fjordbank gly 😃"
+    ],
+    "timestamp": "2026-03-12T14:30:26.619Z"
+  },
+  {
+    "visited_page": "https://omgup10.at",
+    "script_url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/ov2/av0/rch/gefvp/0x4AAAAAABDaGKKSGLylJZFA/auto/fbE/new/normal?lang=auto",
+    "method": "getImageData",
+    "confidence": "AMBIGUOUS",
+    "score": 3,
+    "reason": "Extraction (getImageData) | Small area (1x1) | Text rendered",
+    "texts": [
+      "\\uD83C\\uDDFA\\uD83C\\uDDF8"
+    ],
+    "timestamp": "2026-03-12T14:30:41.492Z"
+  },
+  {
+    "visited_page": "https://omgup10.at",
+    "script_url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/ov2/av0/rch/gefvp/0x4AAAAAABDaGKKSGLylJZFA/auto/fbE/new/normal?lang=auto",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "Ry",
+      "@H1"
+    ],
+    "timestamp": "2026-03-12T14:30:41.504Z"
+  },
+  {
+    "visited_page": "https://omgup10.at",
+    "script_url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/ov2/av0/rch/gefvp/0x4AAAAAABDaGKKSGLylJZFA/auto/fbE/new/normal?lang=auto",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "Ry",
+      "@H1"
+    ],
+    "timestamp": "2026-03-12T14:30:41.508Z"
+  },
+  {
+    "visited_page": "https://lieferando.at",
+    "script_url": "https://www.lieferando.at/consumer-web/app/12/_next/static/chunks/57bb8844.0de9c24cdd73d9d8.js",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "Incognia Web SDK,com <canvas> 1.0",
+      "Incognia Web SDK,com <canvas> 1.0"
+    ],
+    "timestamp": "2026-03-12T14:30:43.572Z"
+  },
+  {
+    "visited_page": "https://lieferando.at",
+    "script_url": "https://www.lieferando.at/consumer-web/app/12/_next/static/chunks/57bb8844.0de9c24cdd73d9d8.js",
+    "method": "toDataURL",
+    "confidence": "CONFIRMED",
+    "score": 13,
+    "reason": "Extraction (toDataURL) | Text rendered | Suspicious text detected",
+    "texts": [
+      "Cwm fjordbank gly 😃",
+      "Cwm fjordbank gly 😃"
+    ],
+    "timestamp": "2026-03-12T14:30:43.687Z"
+  },
+  {
+    "visited_page": "https://lieferando.at",
+    "script_url": "https://www.lieferando.at/consumer-web/app/12/_next/static/chunks/57bb8844.0de9c24cdd73d9d8.js",
+    "method": "toDataURL",
+    "confidence": "CONFIRMED",
+    "score": 13,
+    "reason": "Extraction (toDataURL) | Text rendered | Suspicious text detected",
+    "texts": [
+      "Cwm fjordbank gly 😃",
+      "Cwm fjordbank gly 😃"
+    ],
+    "timestamp": "2026-03-12T14:30:43.692Z"
+  },
+  {
+    "visited_page": "https://lieferando.at",
+    "script_url": "https://www.lieferando.at/consumer-web/app/12/_next/static/chunks/57bb8844.0de9c24cdd73d9d8.js",
+    "method": "toDataURL",
+    "confidence": "CONFIRMED",
+    "score": 13,
+    "reason": "Extraction (toDataURL) | Text rendered | Suspicious text detected",
+    "texts": [
+      "Cwm fjordbank gly 😃",
+      "Cwm fjordbank gly 😃"
+    ],
+    "timestamp": "2026-03-12T14:30:43.693Z"
+  },
+  {
+    "visited_page": "https://lieferando.at",
+    "script_url": "https://www.lieferando.at/consumer-web/app/12/_next/static/chunks/57bb8844.0de9c24cdd73d9d8.js",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "A"
+    ],
+    "timestamp": "2026-03-12T14:30:43.701Z"
+  },
+  {
+    "visited_page": "https://lieferando.at",
+    "script_url": "https://www.lieferando.at/consumer-web/app/12/_next/static/chunks/57bb8844.0de9c24cdd73d9d8.js",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "👾"
+    ],
+    "timestamp": "2026-03-12T14:30:43.712Z"
+  },
+  {
+    "visited_page": "https://lieferando.at",
+    "script_url": "https://www.lieferando.at/consumer-web/app/12/_next/static/chunks/57bb8844.0de9c24cdd73d9d8.js",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "ry",
+      "FBIR",
+      "d\\z"
+    ],
+    "timestamp": "2026-03-12T14:30:43.747Z"
+  },
+  {
+    "visited_page": "https://lieferando.at",
+    "script_url": "https://www.lieferando.at/consumer-web/app/12/_next/static/chunks/57bb8844.0de9c24cdd73d9d8.js",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "ry",
+      "FBIR",
+      "d\\z"
+    ],
+    "timestamp": "2026-03-12T14:30:43.767Z"
+  },
+  {
+    "visited_page": "https://bmw.at",
+    "script_url": "https://www.bmw.at/akam/13/58808ad1",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "Soft Ruddy Foothold 2",
+      "!H71JCaj)]# 1@#"
+    ],
+    "timestamp": "2026-03-12T14:30:52.146Z"
+  },
+  {
+    "visited_page": "https://pinterest.at",
+    "script_url": "https://s.pinimg.com/webapp/31320-2f5f600dacb7eabb.mjs",
+    "method": "toDataURL",
+    "confidence": "CONFIRMED",
+    "score": 13,
+    "reason": "Extraction (toDataURL) | Text rendered | Suspicious text detected",
+    "texts": [
+      "Cwm fjordbank gly 😃",
+      "Cwm fjordbank gly 😃"
+    ],
+    "timestamp": "2026-03-12T14:31:51.837Z"
+  },
+  {
+    "visited_page": "https://iiasa.ac.at",
+    "script_url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/ov2/av0/rch/pav78/0x4AAAAAAADnPIDROrmt1Wwj/dark/fbE/new/normal?lang=auto",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "Ry",
+      "@H1"
+    ],
+    "timestamp": "2026-03-12T14:31:56.778Z"
+  },
+  {
+    "visited_page": "https://iiasa.ac.at",
+    "script_url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/ov2/av0/rch/pav78/0x4AAAAAAADnPIDROrmt1Wwj/dark/fbE/new/normal?lang=auto",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "Ry",
+      "@H1"
+    ],
+    "timestamp": "2026-03-12T14:31:56.782Z"
+  },
+  {
+    "visited_page": "https://idealo.at",
+    "script_url": "https://www.idealo.at/akam/13/6e4f8ee4",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "Soft Ruddy Foothold 2",
+      "!H71JCaj)]# 1@#"
+    ],
+    "timestamp": "2026-03-12T14:32:37.115Z"
+  },
+  {
+    "visited_page": "https://idealo.at",
+    "script_url": "https://www.idealo.at/LyOMmKjEGXmf7/b/vxUloOA-LavBY/GfO5rkui/VCoZJQUXBw/Z0ROK/QkgOTEB?v=f6c32872-a098-2790-0eaa-cf19a767172c",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "SomeCanvasFingerPrint.65@345876",
+      "SomeCanvasFingerPrint.65@345876"
+    ],
+    "timestamp": "2026-03-12T14:32:38.227Z"
+  },
+  {
+    "visited_page": "https://exxpress.at",
+    "script_url": "https://jsc.mgid.com/site/1065619.js",
+    "method": "toDataURL",
+    "confidence": "CONFIRMED",
+    "score": 13,
+    "reason": "Extraction (toDataURL) | Text rendered | Suspicious text detected",
+    "texts": [
+      "Cwm fjordbank gly 😃",
+      "Cwm fjordbank gly 😃"
+    ],
+    "timestamp": "2026-03-12T14:34:00.785Z"
+  },
+  {
+    "visited_page": "https://exxpress.at",
+    "script_url": "https://jsc.mgid.com/site/1065619.js",
+    "method": "toDataURL",
+    "confidence": "CONFIRMED",
+    "score": 13,
+    "reason": "Extraction (toDataURL) | Text rendered | Suspicious text detected",
+    "texts": [
+      "Cwm fjordbank gly 😃",
+      "Cwm fjordbank gly 😃"
+    ],
+    "timestamp": "2026-03-12T14:34:00.785Z"
+  },
+  {
+    "visited_page": "https://exxpress.at",
+    "script_url": "https://jsc.mgid.com/site/1065619.js",
+    "method": "toDataURL",
+    "confidence": "CONFIRMED",
+    "score": 13,
+    "reason": "Extraction (toDataURL) | Text rendered | Suspicious text detected",
+    "texts": [
+      "Cwm fjordbank gly 😃",
+      "Cwm fjordbank gly 😃"
+    ],
+    "timestamp": "2026-03-12T14:34:00.786Z"
+  },
+  {
+    "visited_page": "https://mini.at",
+    "script_url": "https://www.mini.at/akam/13/4bb83464",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "Soft Ruddy Foothold 2",
+      "!H71JCaj)]# 1@#"
+    ],
+    "timestamp": "2026-03-12T14:34:18.314Z"
+  },
+  {
+    "visited_page": "https://belvedere.at",
+    "script_url": "https://newassets.hcaptcha.com/captcha/v1/5ea3feff9cf1292d7051510930d98c4719f64575/static/hcaptcha.html",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "😀"
+    ],
+    "timestamp": "2026-03-12T14:34:22.410Z"
+  },
+  {
+    "visited_page": "https://belvedere.at",
+    "script_url": "https://newassets.hcaptcha.com/captcha/v1/5ea3feff9cf1292d7051510930d98c4719f64575/static/hcaptcha.html",
+    "method": "getImageData",
+    "confidence": "AMBIGUOUS",
+    "score": 3,
+    "reason": "Extraction (getImageData) | Small area (2x2) | Text rendered",
+    "texts": [
+      "😀"
+    ],
+    "timestamp": "2026-03-12T14:34:22.412Z"
+  },
+  {
+    "visited_page": "https://belvedere.at",
+    "script_url": "https://newassets.hcaptcha.com/captcha/v1/5ea3feff9cf1292d7051510930d98c4719f64575/static/hcaptcha.html",
+    "method": "getImageData",
+    "confidence": "AMBIGUOUS",
+    "score": 3,
+    "reason": "Extraction (getImageData) | Small area (2x2) | Text rendered",
+    "texts": [
+      "😀"
+    ],
+    "timestamp": "2026-03-12T14:34:22.444Z"
+  },
+  {
+    "visited_page": "https://belvedere.at",
+    "script_url": "https://newassets.hcaptcha.com/captcha/v1/5ea3feff9cf1292d7051510930d98c4719f64575/static/hcaptcha.html",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "xyz😃👾",
+      "xyz😃👾"
+    ],
+    "timestamp": "2026-03-12T14:34:22.478Z"
+  },
+  {
+    "visited_page": "https://belvedere.at",
+    "script_url": "https://newassets.hcaptcha.com/captcha/v1/5ea3feff9cf1292d7051510930d98c4719f64575/static/hcaptcha.html",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "❤️🤪🎉👋"
+    ],
+    "timestamp": "2026-03-12T14:34:22.521Z"
+  },
+  {
+    "visited_page": "https://spar.at",
+    "script_url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/ov2/av0/rch/v7cqs/0x4AAAAAAADNOHjaRr6Y2olQ/light/fbE/new/normal?lang=auto",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "Ry",
+      "@H1"
+    ],
+    "timestamp": "2026-03-12T14:34:40.523Z"
+  },
+  {
+    "visited_page": "https://spar.at",
+    "script_url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/ov2/av0/rch/v7cqs/0x4AAAAAAADNOHjaRr6Y2olQ/light/fbE/new/normal?lang=auto",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "Ry",
+      "@H1"
+    ],
+    "timestamp": "2026-03-12T14:34:40.528Z"
+  },
+  {
+    "visited_page": "https://spar.at",
+    "script_url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/ov2/av0/rch/v7cqs/0x4AAAAAAADNOHjaRr6Y2olQ/light/fbE/new/normal?lang=auto",
+    "method": "getImageData",
+    "confidence": "AMBIGUOUS",
+    "score": 3,
+    "reason": "Extraction (getImageData) | Small area (1x1) | Text rendered",
+    "texts": [
+      "\\uD83C\\uDDFA\\uD83C\\uDDF8"
+    ],
+    "timestamp": "2026-03-12T14:34:40.550Z"
+  },
+  {
+    "visited_page": "https://bankaustria.at",
+    "script_url": "https://www.bankaustria.at/tunk?v=1",
+    "method": "toDataURL",
+    "confidence": "CONFIRMED",
+    "score": 13,
+    "reason": "Extraction (toDataURL) | Text rendered | Suspicious text detected",
+    "texts": [
+      "Cwm fjordbank glyphs vext quiz, 😃 \t\b 19",
+      "Cwm fjordbank glyphs vext quiz, 😃 \t\b 19",
+      "Cwm fjordbank glyphs vext quiz, 😃 \t\b 19"
+    ],
+    "timestamp": "2026-03-12T14:35:08.929Z"
+  },
+  {
+    "visited_page": "https://vinted.at",
+    "script_url": "https://marketplace-web-assets.vinted.com/_next/static/chunks/5ed195a8ceb6d83d.js",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "Incognia Web SDK,com <canvas> 1.0",
+      "Incognia Web SDK,com <canvas> 1.0"
+    ],
+    "timestamp": "2026-03-12T14:35:57.774Z"
+  },
+  {
+    "visited_page": "https://vinted.at",
+    "script_url": "https://marketplace-web-assets.vinted.com/_next/static/chunks/5ed195a8ceb6d83d.js",
+    "method": "toDataURL",
+    "confidence": "CONFIRMED",
+    "score": 13,
+    "reason": "Extraction (toDataURL) | Text rendered | Suspicious text detected",
+    "texts": [
+      "Cwm fjordbank gly 😃",
+      "Cwm fjordbank gly 😃"
+    ],
+    "timestamp": "2026-03-12T14:35:57.899Z"
+  },
+  {
+    "visited_page": "https://vinted.at",
+    "script_url": "https://marketplace-web-assets.vinted.com/_next/static/chunks/5ed195a8ceb6d83d.js",
+    "method": "toDataURL",
+    "confidence": "CONFIRMED",
+    "score": 13,
+    "reason": "Extraction (toDataURL) | Text rendered | Suspicious text detected",
+    "texts": [
+      "Cwm fjordbank gly 😃",
+      "Cwm fjordbank gly 😃"
+    ],
+    "timestamp": "2026-03-12T14:35:57.904Z"
+  },
+  {
+    "visited_page": "https://vinted.at",
+    "script_url": "https://marketplace-web-assets.vinted.com/_next/static/chunks/5ed195a8ceb6d83d.js",
+    "method": "toDataURL",
+    "confidence": "CONFIRMED",
+    "score": 13,
+    "reason": "Extraction (toDataURL) | Text rendered | Suspicious text detected",
+    "texts": [
+      "Cwm fjordbank gly 😃",
+      "Cwm fjordbank gly 😃"
+    ],
+    "timestamp": "2026-03-12T14:35:57.905Z"
+  },
+  {
+    "visited_page": "https://vinted.at",
+    "script_url": "https://marketplace-web-assets.vinted.com/_next/static/chunks/5ed195a8ceb6d83d.js",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "A"
+    ],
+    "timestamp": "2026-03-12T14:35:57.911Z"
+  },
+  {
+    "visited_page": "https://vinted.at",
+    "script_url": "https://marketplace-web-assets.vinted.com/_next/static/chunks/5ed195a8ceb6d83d.js",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "👾"
+    ],
+    "timestamp": "2026-03-12T14:35:57.918Z"
+  },
+  {
+    "visited_page": "https://vinted.at",
+    "script_url": "https://marketplace-web-assets.vinted.com/_next/static/chunks/5ed195a8ceb6d83d.js",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "ry",
+      "FBIR",
+      "d\\z"
+    ],
+    "timestamp": "2026-03-12T14:35:57.946Z"
+  },
+  {
+    "visited_page": "https://vinted.at",
+    "script_url": "https://marketplace-web-assets.vinted.com/_next/static/chunks/5ed195a8ceb6d83d.js",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "ry",
+      "FBIR",
+      "d\\z"
+    ],
+    "timestamp": "2026-03-12T14:35:57.965Z"
+  },
+  {
+    "visited_page": "https://douglas.at",
+    "script_url": "https://www.douglas.at/akam/13/2b0b83de",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "Soft Ruddy Foothold 2",
+      "!H71JCaj)]# 1@#"
+    ],
+    "timestamp": "2026-03-12T14:36:59.222Z"
+  },
+  {
+    "visited_page": "https://douglas.at",
+    "script_url": "https://tttd.douglas.at/www-douglas-at/prod/utag.js",
+    "method": "toDataURL",
+    "confidence": "CONFIRMED",
+    "score": 13,
+    "reason": "Extraction (toDataURL) | Text rendered | Suspicious text detected",
+    "texts": [
+      "Cwm fjordbank gly 😃",
+      "Cwm fjordbank gly 😃"
+    ],
+    "timestamp": "2026-03-12T14:37:00.474Z"
+  },
+  {
+    "visited_page": "https://douglas.at",
+    "script_url": "https://tttd.douglas.at/www-douglas-at/prod/utag.js",
+    "method": "toDataURL",
+    "confidence": "CONFIRMED",
+    "score": 13,
+    "reason": "Extraction (toDataURL) | Text rendered | Suspicious text detected",
+    "texts": [
+      "Cwm fjordbank gly 😃",
+      "Cwm fjordbank gly 😃"
+    ],
+    "timestamp": "2026-03-12T14:37:00.476Z"
+  },
+  {
+    "visited_page": "https://douglas.at",
+    "script_url": "https://tttd.douglas.at/www-douglas-at/prod/utag.js",
+    "method": "toDataURL",
+    "confidence": "CONFIRMED",
+    "score": 13,
+    "reason": "Extraction (toDataURL) | Text rendered | Suspicious text detected",
+    "texts": [
+      "Cwm fjordbank gly 😃",
+      "Cwm fjordbank gly 😃"
+    ],
+    "timestamp": "2026-03-12T14:37:00.490Z"
+  },
+  {
+    "visited_page": "https://douglas.at",
+    "script_url": "https://www.douglas.at/2743S4kYOI/mrIA59/9DK6/r47GJm7YiXEw/CGJsZEZJ/TG/M5BGMMOmkB?v=679b5a08-b41b-ddd5-7ba8-bfc1ca6817d4",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "SomeCanvasFingerPrint.65@345876",
+      "SomeCanvasFingerPrint.65@345876"
+    ],
+    "timestamp": "2026-03-12T14:37:01.490Z"
+  },
+  {
+    "visited_page": "https://finkzeit.at",
+    "script_url": "https://js-eu1.hs-analytics.net/analytics/1773324000000/25260617.js",
+    "method": "toDataURL",
+    "confidence": "CONFIRMED",
+    "score": 13,
+    "reason": "Extraction (toDataURL) | Text rendered | Suspicious text detected",
+    "texts": [
+      "Cwm fjordbank gly 😃",
+      "Cwm fjordbank gly 😃"
+    ],
+    "timestamp": "2026-03-12T14:37:04.287Z"
+  },
+  {
+    "visited_page": "https://finkzeit.at",
+    "script_url": "https://js-eu1.hs-analytics.net/analytics/1773324000000/25260617.js",
+    "method": "toDataURL",
+    "confidence": "CONFIRMED",
+    "score": 13,
+    "reason": "Extraction (toDataURL) | Text rendered | Suspicious text detected",
+    "texts": [
+      "Cwm fjordbank gly 😃",
+      "Cwm fjordbank gly 😃"
+    ],
+    "timestamp": "2026-03-12T14:37:04.287Z"
+  },
+  {
+    "visited_page": "https://finkzeit.at",
+    "script_url": "https://js-eu1.hs-analytics.net/analytics/1773324000000/25260617.js",
+    "method": "toDataURL",
+    "confidence": "CONFIRMED",
+    "score": 13,
+    "reason": "Extraction (toDataURL) | Text rendered | Suspicious text detected",
+    "texts": [
+      "Cwm fjordbank gly 😃",
+      "Cwm fjordbank gly 😃"
+    ],
+    "timestamp": "2026-03-12T14:37:04.287Z"
+  },
+  {
+    "visited_page": "https://kra46.at",
+    "script_url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/ov2/av0/rch/2j5e9/0x4AAAAAAADnPIDROrmt1Wwj/dark/fbE/new/normal?lang=auto",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "Ry",
+      "@H1"
+    ],
+    "timestamp": "2026-03-12T14:38:38.417Z"
+  },
+  {
+    "visited_page": "https://kra46.at",
+    "script_url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/ov2/av0/rch/2j5e9/0x4AAAAAAADnPIDROrmt1Wwj/dark/fbE/new/normal?lang=auto",
+    "method": "toDataURL",
+    "confidence": "PROBABLE",
+    "score": 8,
+    "reason": "Extraction (toDataURL) | Text rendered",
+    "texts": [
+      "Ry",
+      "@H1"
+    ],
+    "timestamp": "2026-03-12T14:38:38.421Z"
+  },
+  {
+    "visited_page": "https://kra46.at",
+    "script_url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/ov2/av0/rch/2j5e9/0x4AAAAAAADnPIDROrmt1Wwj/dark/fbE/new/normal?lang=auto",
+    "method": "getImageData",
+    "confidence": "AMBIGUOUS",
+    "score": 3,
+    "reason": "Extraction (getImageData) | Small area (1x1) | Text rendered",
+    "texts": [
+      "\\uD83C\\uDDFA\\uD83C\\uDDF8"
+    ],
+    "timestamp": "2026-03-12T14:38:38.787Z"
+  }
+]
